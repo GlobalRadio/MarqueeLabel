@@ -23,6 +23,5 @@ let package = Package(
             dependencies: [],
             path: "Sources",
             resources: [.copy("PrivacyInfo.xcprivacy")])
-    ],
-    swiftLanguageVersions: [.v5]
+    ]
 )
