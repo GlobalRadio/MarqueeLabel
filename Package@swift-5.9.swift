@@ -6,8 +6,8 @@ import PackageDescription
 let package = Package(
     name: "MarqueeLabel",
     platforms: [
-        .iOS(.v12),
-        .tvOS(.v12),
+        .iOS("18.0"),
+        .tvOS("18.0"),
         .visionOS(.v1)
     ],
     products: [
